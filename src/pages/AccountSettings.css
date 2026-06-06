@@ -1,0 +1,82 @@
+.settings-page {
+  padding: 24px 20px;
+  background-color: #ffffff;
+  min-height: 844px;
+}
+
+.settings-heading {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+/* Light grey card background */
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: #f7f8fa;
+  padding: 20px 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Wrapper to position camera badge on top of avatar */
+.avatar-wrapper {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+}
+
+/* Round profile image */
+.avatar-img {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Purple circle with camera icon — bottom-right of avatar */
+.camera-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 24px;
+  height: 24px;
+  background-color: #6c3ce1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.camera-icon {
+  font-size: 12px;
+}
+
+.profile-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.profile-email {
+  font-size: 13px;
+  color: #555555;
+}
+
+/* Bio paragraph */
+.profile-bio {
+  font-size: 13px;
+  color: #1a1a1a;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+/* Dashed line divider — matches design */
+.divider {
+  border-top: 1.5px dashed #cccccc;
+}

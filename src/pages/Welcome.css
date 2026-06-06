@@ -1,0 +1,65 @@
+.welcome-page {
+  display: flex;
+  flex-direction: column;
+  height: 844px;
+  background-color: #f7f8fa;
+}
+
+/* Large blank area at the top */
+.welcome-spacer {
+  flex: 1;
+}
+
+/* Bottom section with content */
+.welcome-bottom {
+  padding: 32px 24px 40px 24px;
+  background-color: #f7f8fa;
+}
+
+.welcome-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.welcome-subtitle {
+  font-size: 15px;
+  color: #888888;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* Shared button base styles */
+.btn-primary,
+.btn-secondary {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+/* Purple filled button */
+.btn-primary {
+  background-color: #6c3ce1;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #5a2ecf;
+}
+
+/* Light purple outlined button */
+.btn-secondary {
+  background-color: #d9cff5;
+  color: #1a1a1a;
+}
+
+.btn-secondary:hover {
+  background-color: #c9bde8;
+}
